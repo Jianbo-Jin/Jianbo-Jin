@@ -7,7 +7,7 @@
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-jianbo.USTC%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jianbo.USTC@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jianbo%20Jin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://de.linkedin.com/in/jianbo-jin-ph-d-8210a7191)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jianbo%20Jin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jianbo-jin-8210a7191/)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=SyybV1oAAAAJ&hl=en)
 
 </div>
